@@ -196,6 +196,10 @@ Configuration comes from environment variables, with local-development defaults 
 
 ---
 
+## Contributing and security
+
+Contributions require the owner's written permission; see [`CONTRIBUTING.md`](CONTRIBUTING.md). Report vulnerabilities privately as described in [`SECURITY.md`](SECURITY.md); never in a public issue.
+
 ## License
 
 Copyright (c) 2026 Eren Yılmaz. All rights reserved. The source is publicly visible for evaluation only; see [`LICENSE`](LICENSE). To request permission to use any part of it, contact eerenyilmazz1@gmail.com.
